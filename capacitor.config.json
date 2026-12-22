@@ -1,0 +1,22 @@
+{
+  "appId": "id.go.bandung.sukaluyu.admin",
+  "appName": "Sukaluyu Admin",
+  "webDir": "public",
+  "server": {
+    "url": "https://sukaluyu.bandung.go.id",
+    "cleartext": false,
+    "allowNavigation": [
+      "sukaluyu.bandung.go.id"
+    ]
+  },
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  },
+  "plugins": {
+    "CapacitorCookies": {
+      "enabled": true
+    }
+  }
+}

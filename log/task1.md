@@ -1,0 +1,1 @@
+diwebsite ini untuk uix/uxnya masih jelek jadi perbaikilah tampilan atau ui/uxnya sesuai dengan skill atau ui-ux dari project aku sebelumnya yg docsnya ada di file `@docs/skill/ui-ux.md`
